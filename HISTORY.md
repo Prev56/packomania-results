@@ -1,0 +1,7 @@
+# Submission history (csqv, Packomania)
+
+One line per submission whose sending is documented, in chronological order. Dates marked "at the latest" or "declared" are not taken from a send receipt. "Beat the table" = number of files whose sum exceeded the published value of the day, when the batch manifest gives it (n/a otherwise). Archive = release zip (content exactly as sent), sha256 of the archive.
+
+| # | Send date | Folder | Files | N range | Beat the table | Archive | sha256 | Note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-09-16 | submissions/2026-09-16_first-216 | 216 | 54-300 | 61 | csqv_denoual_20260916_first-216.zip | `bd48483478baf8583fd6c0fa036ea223c307a1dc4ad660b2fac74a8661a0d926` |  |
