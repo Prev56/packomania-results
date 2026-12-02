@@ -6,3 +6,4 @@ One line per submission whose sending is documented, in chronological order. Dat
 |---|---|---|---|---|---|---|---|---|
 | 1 | 2026-09-16 | submissions/2026-09-16_first-216 | 216 | 54-300 | 61 | csqv_denoual_20260916_first-216.zip | `bd48483478baf8583fd6c0fa036ea223c307a1dc4ad660b2fac74a8661a0d926` |  |
 | 2 | 2026-09-20 | submissions/2026-09-20_resubmission-49 | 49 | 84-300 | n/a | csqv_denoual_20260920_resubmission-49.zip | `4f3348bedc70f4af5e25f096f8bb4b2e40c4de99034440431c1ff01510be8c49` |  |
+| 3 | 2026-09-22 (at the latest) | submissions/on-or-before-2026-09-22_N301-400 | 100 | 301-400 | n/a | csqv_denoual_20260922_N301-400.zip | `a7af1dcdee8b76bced157f64a78b0a88076bddb69416b2cb0f90e7837ec59cf2` | Date of the first public mention of this batch; the batch was sent on or before that day. |
