@@ -5,9 +5,10 @@ Copyright (c) 2026 the owner of github.com/Prev56
 The files of this repository are licensed under the Creative Commons
 Attribution 4.0 International licence, with the exception below.
 
-Exception: any value taken from the Packomania table belongs to its
-authors and to E. Specht (packomania.com). It is reproduced for reference only
-and is not covered by this licence.
+Exception: the column `table_today` of COVERAGE.csv, and any value taken
+from the Packomania table, belong to their authors and to E. Specht
+(packomania.com). They are reproduced for reference only and are not
+covered by this licence.
 
 Suggested attribution: "csqv submissions history", github.com/Prev56/packomania-results, CC BY 4.0.
 

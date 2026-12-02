@@ -5,7 +5,7 @@ One line per submission whose sending is documented, in chronological order. Dat
 | # | Send date | Folder | Files | N range | Beat the table | Archive | sha256 | Note |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 2026-09-16 | submissions/2026-09-16_first-216 | 216 | 54-300 | 61 | csqv_denoual_20260916_first-216.zip | `bd48483478baf8583fd6c0fa036ea223c307a1dc4ad660b2fac74a8661a0d926` |  |
-| 2 | 2026-09-20 | submissions/2026-09-20_resubmission-49 | 49 | 84-300 | n/a | csqv_denoual_20260920_resubmission-49.zip | `4f3348bedc70f4af5e25f096f8bb4b2e40c4de99034440431c1ff01510be8c49` |  |
+| 2 | 2026-09-20 | submissions/2026-09-20_resubmission-49 | 49 | 84-300 | n/a | csqv_denoual_20260920_resubmission-49.zip | `4f3348bedc70f4af5e25f096f8bb4b2e40c4de99034440431c1ff01510be8c49` | Sums visible in the Packomania table (in the table of 2026-12-02 or in a reference table captured after 2026-09-20): 2 of 49; status: integrated for 2 of 49 sums, not visible in the table for 47. |
 | 3 | 2026-09-22 (at the latest) | submissions/on-or-before-2026-09-22_N301-400 | 100 | 301-400 | n/a | csqv_denoual_20260922_N301-400.zip | `a7af1dcdee8b76bced157f64a78b0a88076bddb69416b2cb0f90e7837ec59cf2` | Date of the first public mention of this batch; the batch was sent on or before that day. |
 | 4 | 2026-09-23 (at the latest) | submissions/on-or-before-2026-09-23_gaps-287-299 | 4 | 287-299 | n/a | csqv_denoual_20260923_gaps-287-299.zip | `dc65574df7d451f85c7b6c56d9f9669d334a1f5b207c1492c60b18ac31cf7c61` | Date of the first public mention of this batch; the batch was sent on or before that day. |
 | 5 | 2026-09-24 | submissions/2026-09-24_N203-300 | 33 | 203-300 | 33 | csqv_denoual_20260924_N203-300.zip | `87ea9b00f640d1dac0fc6344dd75d2eb68ce68ac277603aa2141062f71fbf4d0` |  |

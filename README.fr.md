@@ -4,12 +4,18 @@ Ce dépôt retrace, dans l'ordre chronologique, chaque lot d'empilements csqv do
 
 csqv : pour un N donné, placer N cercles sans chevauchement, à rayons libres, dans le carré unité, de façon que la somme des rayons soit la plus grande possible. Packomania publie la meilleure somme connue pour chaque N.
 
+Au moment de l'envoi, la table Packomania n'avait aucune entrée pour 9622 des 9844 valeurs de N envoyées ici (tables de référence relevées à l'époque ; 100 valeurs sans table relevée). Le 2026-12-02, la table crédite 4641 entrées à la référence [22], dont 4571 pour N <= 5000.
+
 ## Contenu
 
 - `HISTORY.md` : une ligne par soumission (date d'envoi, nombre de fichiers, plage de N, nombre de fichiers battant la table du jour quand le manifeste du lot le dit, nom et sha256 de l'archive).
+- `COVERAGE.csv` et `COVERAGE.md` : pour chaque N de 1 à 10000, date du premier envoi, état de la table Packomania à ce moment, notre meilleure somme envoyée, la valeur de la table lue le 2026-12-02, et l'égalité éventuelle ; comptes par tranche de 1000 N.
+- `PROVENANCE.md` : les N dont l'empilement envoyé provient d'une recherche partie d'un empilement publié dans la table Packomania par un autre auteur, avec cet auteur et le lot.
 - `submissions/<date>_<étiquette>/submission.csv` : pour chaque fichier du lot, `N,sum_radii,sha256,file`. Les sommes et les empreintes sont recalculées depuis les fichiers `.pck`.
 - `MANIFESTE_SHA256.txt` : `sha256  chemin` pour chaque fichier suivi, plus `sha256  release/<archive>` pour chaque archive de release.
 - Les fichiers `.pck` ne sont pas dans git. Chaque lot est joint à une release GitHub sous la forme d'une archive zip dont le contenu est exactement ce qui a été envoyé.
+
+Certains empilements qui améliorent une entrée existante (état « improved » dans `COVERAGE.csv`) ont été obtenus en partant de l'empilement publié dans la table pour ce N ; la table crédite cet empilement antérieur à son auteur. Les cas documentés sont listés dans `PROVENANCE.md`.
 
 ## Le format .pck
 
@@ -41,12 +47,13 @@ Une marge ou un écart de l'ordre de 1e-14 ou moins signifie qu'à la précision
 ## Limites
 
 - Les empilements sont numériques (coordonnées en virgule flottante). Aucune optimalité n'est revendiquée, pour aucun N.
+- Les valeurs de la table ont été lues le 2026-12-02 et évoluent. À cette date, la plupart des empilements envoyés pour N > 5000 n'étaient pas encore listés dans la table (voir `COVERAGE.md`).
 - Certaines dates d'envoi sont approximatives (voir les notes de `HISTORY.md`). Les lots préparés sans trace d'envoi ne figurent pas ici.
 - Les dates des commits sont celles de la construction du dépôt (2026-12-02), pas des dates d'envoi.
 
 ## Licence
 
-Creative Commons Attribution 4.0 International (CC BY 4.0) : https://creativecommons.org/licenses/by/4.0/legalcode . Copyright 2026, le propriétaire de github.com/Prev56. Voir `LICENSE`. Toute valeur tirée de la table Packomania appartient à ses auteurs et à E. Specht et ne relève pas de cette licence.
+Creative Commons Attribution 4.0 International (CC BY 4.0) : https://creativecommons.org/licenses/by/4.0/legalcode . Copyright 2026, le propriétaire de github.com/Prev56. Voir `LICENSE`. La colonne `table_today` de `COVERAGE.csv`, et toute valeur tirée de la table Packomania, appartiennent à leurs auteurs et à E. Specht et ne relèvent pas de cette licence.
 
 ## Citation
 
