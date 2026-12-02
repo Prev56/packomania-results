@@ -5,3 +5,4 @@ One line per submission whose sending is documented, in chronological order. Dat
 | # | Send date | Folder | Files | N range | Beat the table | Archive | sha256 | Note |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 2026-09-16 | submissions/2026-09-16_first-216 | 216 | 54-300 | 61 | csqv_denoual_20260916_first-216.zip | `bd48483478baf8583fd6c0fa036ea223c307a1dc4ad660b2fac74a8661a0d926` |  |
+| 2 | 2026-09-20 | submissions/2026-09-20_resubmission-49 | 49 | 84-300 | n/a | csqv_denoual_20260920_resubmission-49.zip | `4f3348bedc70f4af5e25f096f8bb4b2e40c4de99034440431c1ff01510be8c49` |  |
