@@ -13,3 +13,4 @@ One line per submission whose sending is documented, in chronological order. Dat
 | 7 | 2026-09-29 | submissions/2026-09-29_consolidated-331 | 331 | 95-500 | 242 | csqv_denoual_20260929_complet.zip | `ac6aafe0e8a0c6fdf057b4e48d44f6ba68fdfc3b09c9790c5aecc5d6380dc8ff` |  |
 | 8 | 2026-09-29 | submissions/2026-09-29_complement-13 | 13 | 97-466 | 12 | csqv_denoual_20260929_complement.zip | `5c6b26480be52463c150e78bb08bd839c3febaa4813d945a6cb5a5a2bb23785d` |  |
 | 9 | 2026-09-30 | submissions/2026-09-30_up-to-500 | 18 | 100-493 | 11 | csqv_denoual_20260930_jusqua500.zip | `36d1191f19307c2314b4f6b0e2a08492e74878cafbd2a50070d9f3b3affc41d7` |  |
+| 10 | 2026-11-09 | submissions/2026-11-09_N137-9604 | 4620 | 137-9604 | 137 | csqv_denoual_20261109.zip | `f464bb341f094e591321bfa3246f204d165589c5f3c18f807bc8490a26bdb663` |  |
