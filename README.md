@@ -2,6 +2,8 @@
 
 This repository traces, in chronological order, every batch of csqv packings whose sending is documented, submitted to the Packomania table (maintainer: E. Specht, packomania.com).
 
+These results come from the EventCompute research project: methods, context and the mathematical note on the sum of radii are presented at [eventcompute.com](https://eventcompute.com/en/results/).
+
 csqv: for a given N, place N non-overlapping circles with free radii inside the unit square so that the sum of the radii is as large as possible. Packomania publishes the best known sum for each N.
 
 At the time of sending, the Packomania table had no entry for 9622 of the 9844 values of N sent here (reference tables recorded at the time; 100 values without a recorded table). On 2026-12-02, the table credits 4641 entries to reference [22], 4571 of them for N <= 5000.
